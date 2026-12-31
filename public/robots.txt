@@ -1,0 +1,8 @@
+# robots.txt for voxiflow.ai
+User-agent: *
+Allow: /
+
+# Block nothing meaningful; allow full crawl of the marketing site
+Disallow: /assets/
+
+Sitemap: https://voxiflow.ai/sitemap.xml
